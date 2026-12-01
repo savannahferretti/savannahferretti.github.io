@@ -10,7 +10,7 @@ description: "Peer-reviewed publications."
 <div class="publication">
   <p class="publication__title">Discovering equations for the thermodynamics of South Asian monsoon precipitation</p>
   <p class="publication__authors"><strong>S. L. Ferretti</strong>, J. W. Baldwin, M. S. Pritchard, & T. Beucler</p>
-  <p class="publication__venue">Submitted to the Journal of Advances in Modeling Earth Systems</p>
+  <p class="publication__venue">In review at the Journal of Advances in Modeling Earth Systems</p>
   <div class="publication__links">
     <a href="https://doi.org/10.48550/arXiv.2611.14401">Paper</a>
     <a href="https://github.com/savannahferretti/monsoon-discovery">Code</a>
